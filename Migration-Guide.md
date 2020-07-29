@@ -1,0 +1,1 @@
+Renaming the import from 'react-native-dotenv' to '@env'
