@@ -1,6 +1,6 @@
 # v0.x.x to v2.x.x
 
-##1
+## 1
 
 Rename the import from 'react-native-dotenv' to '@env':
 
@@ -16,7 +16,7 @@ After:
 import {API_URL, API_TOKEN} from '@env'
 ```
 
-##2
+## 2
 
 Make sure to add `module:react-native-dotenv` to the list of babel plugins
 
