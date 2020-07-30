@@ -31,4 +31,7 @@ module.exports = {
   ]
 };
 ```
+.
+## 3
 
+If you are also using `babel-plugin-dotenv-import`, make sure you pick one or the other as this repo is a fork of that repo.
