@@ -1,5 +1,7 @@
 # v0.x.x to v2.x.x
 
+> See the [reason behind the update](./Story-of-this-repo)
+
 ## 1
 
 Rename the import from 'react-native-dotenv' to '@env':
