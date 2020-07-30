@@ -20,7 +20,7 @@ import {API_URL, API_TOKEN} from '@env'
 
 ## 2
 
-Make sure to add `module:react-native-dotenv` to the list of babel plugins
+Make sure to add `module:react-native-dotenv` to the list of babel plugins from the list of presets
 
 ```js
 module.exports = {
