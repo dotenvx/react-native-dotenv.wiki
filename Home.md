@@ -2,7 +2,6 @@ Welcome to the react-native-dotenv wiki!
 
 ## TODO
 
-- [ ] move multi-env behind a toggle
 - [ ] fix multi-env
 - [ ] migration guide
 - [ ] remind people to add `.env` files to `.gitignore`
