@@ -5,7 +5,6 @@ Welcome to the react-native-dotenv wiki!
 - [ ] fix multi-env
 - [ ] migration guide
 - [ ] remind people to add `.env` files to `.gitignore`
-- [ ] Inform users of default settings
 
 ## Publishing
 
