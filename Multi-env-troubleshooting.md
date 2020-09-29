@@ -1,5 +1,5 @@
-I suppose you could even do `{ path: 'ios/.env' }`, but I have not tried this so let me know if this works.
+They must all be at the same path. so if you specify `{ path: 'bob'}`, your environment-specific variables must be at `bob.development`, `bob.test`, and `bob.production`. The environment-specific variables always overwrite the default values in your `.env`. If you omit one of these 3, then it won't be included but hopefully you have the default values.
 
-In general, release is production and debug is development.
+Maybe even try setting your path config as `{ path: 'ios/.env' }`, then let us know if this works.
 
 Look at the [react native CLI documentation](https://github.com/react-native-community/cli/blob/master/docs/commands.md) for more on how to set it to the various Babel/Node environments.
