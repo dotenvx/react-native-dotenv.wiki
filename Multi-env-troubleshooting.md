@@ -3,3 +3,16 @@ They must all be at the same path. so if you specify `{ path: 'bob'}`, your envi
 Maybe even try setting your path config as `{ path: 'ios/.env' }`, then let us know if this works.
 
 Look at the [react native CLI documentation](https://github.com/react-native-community/cli/blob/master/docs/commands.md) for more on how to set it to the various Babel/Node environments.
+
+This package now supports environment specific variables. This means you may now import environment variables from multiple files, i.e. `.env`, `.env.development`, `.env.production`, and `.env.test`.
+
+The base set of variables will be `.env` and the environment-specific variables will overwrite them.
+
+The variables will automatically be pulled from the appropriate environment and development is the default. The choice of environment is based on your Babel environment first and if it can't find that your NPM environment, which should actually be the same, but if the Babel environment isn't set it uses the NPM environment for robustness.
+
+In general, **Release** is `production` and **Debug** is `development`. 
+
+### Reference Material
+
+* [babel environments](https://babeljs.io/docs/en/6.26.3/babelrc#env-option)
+* [dotenv documentation](https://www.npmjs.com/package/dotenv)
