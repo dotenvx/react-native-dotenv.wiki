@@ -3,3 +3,5 @@ They must all be at the same path. so if you specify `{ path: 'bob'}`, your envi
 Maybe even try setting your path config as `{ path: 'ios/.env' }`, then let us know if this works.
 
 Look at the [react native CLI documentation](https://github.com/react-native-community/cli/blob/master/docs/commands.md) for more on how to set it to the various Babel/Node environments.
+
+Are you using Expo? There may be better info [on the expo-specific page](https://docs.expo.io/guides/environment-variables/)
