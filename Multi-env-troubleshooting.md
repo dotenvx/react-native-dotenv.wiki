@@ -27,5 +27,5 @@ Regarding which environment you choose, this is from your [CLI commands](https:/
 
 ### Reference Material
 
-* [babel environments](https://babeljs.io/docs/en/6.26.3/babelrc#env-option)
+* [babel environments](https://babeljs.io/docs/en/options#envname)
 * [dotenv documentation](https://www.npmjs.com/package/dotenv)
