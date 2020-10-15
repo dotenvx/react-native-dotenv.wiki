@@ -10,7 +10,20 @@ The base set of variables will be `.env` and the environment-specific variables 
 
 The variables will automatically be pulled from the appropriate environment and development is the default. The choice of environment is based on your Babel environment first and if it can't find that your NPM environment, which should actually be the same, but if the Babel environment isn't set it uses the NPM environment for robustness.
 
-In general, **Release** is `production` and **Debug** is `development`. 
+## XCode
+
+* `Configuration=Release` => `NODE_ENV=production`
+* `Configuration=Debug` (default) => `NODE_ENV=development`
+
+Read more about how to set that here: https://shockoe.com/ideas/development/how-to-setup-configurations-and-schemes-in-xcode/
+
+## React Native CLI
+
+Regarding which environment you choose, this is from your [CLI commands](https://github.com/react-native-community/cli/blob/master/docs/commands.md#start). By default, the CLI commands have `NODE_ENV=development` so to use `production` variables, it's a bit of specification.
+
+* `react-native run-android --variant=release`
+* `react-native run-ios --configuration=Release`
+* `react-native bundle --dev=false`
 
 ### Reference Material
 
