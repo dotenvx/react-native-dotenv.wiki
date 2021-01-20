@@ -12,12 +12,6 @@ module.exports = {
 }
 ```
 
-* release vs debug
-
-```shell
-react-native run-ios --configuration Release
-```
-
 * Variables caching (add to caveats)
 
 `yarn start --reset-cache`
