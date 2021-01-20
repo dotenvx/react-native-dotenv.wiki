@@ -17,6 +17,10 @@ The variables will automatically be pulled from the appropriate environment and 
 
 Read more about how to set that here: https://shockoe.com/ideas/development/how-to-setup-configurations-and-schemes-in-xcode/
 
+## Android
+
+Make sure to follow the Android signing guide before trying to build https://reactnative.dev/docs/signed-apk-android#adding-signing-config-to-your-apps-gradle-config
+
 ## React Native CLI
 
 Regarding which environment you choose, this is from your [CLI commands](https://github.com/react-native-community/cli/blob/master/docs/commands.md#start). By default, the CLI commands have `NODE_ENV=development` so to use `production` variables, it's a bit of specification.
