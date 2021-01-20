@@ -15,9 +15,3 @@ https://github.com/facebook/react-native/issues/29351#issuecomment-657929014
 > Problem: `Unable to resolve module 'fs' from 'node_modules/react-native-dotenv/index.js'`
 
 Solution: do not use `fs` for this. Make sure you double check the [migration guide](https://github.com/goatandsheep/react-native-dotenv/wiki/Migration-Guide#1)
-
-## 4 ##
-
-> Problem: Variables caching
-
-Solution: `yarn start --reset-cache`
