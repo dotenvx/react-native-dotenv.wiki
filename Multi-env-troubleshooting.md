@@ -19,7 +19,7 @@ Read more about how to set that here: https://shockoe.com/ideas/development/how-
 
 ## Android
 
-Make sure to follow the Android signing guide before trying to build https://reactnative.dev/docs/signed-apk-android#adding-signing-config-to-your-apps-gradle-config
+Make sure to follow the Android signing guide before trying to build prod https://reactnative.dev/docs/signed-apk-android#adding-signing-config-to-your-apps-gradle-config
 
 ## React Native CLI
 
