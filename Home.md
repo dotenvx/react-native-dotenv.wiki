@@ -18,6 +18,27 @@ module.exports = {
 react-native run-ios --configuration Release
 ```
 
+### Typescript
+
+- Create a `types` folder in your project
+- Inside that folder, create a `*.d.ts`file, say, `env.d.ts`
+- in that file, declare a module as the following format:
+```ts
+declare module '@env' {
+  export const API_BASE: string;
+}
+```
+You should add all of your .env variables inside this module.
+
+- Finally, add this folder into the `typeRoots` field in your `tsconfig.json` file:
+```json
+{
+...
+    "typeRoots": ["./src/types"],
+...
+}
+```
+
 ## Publishing
 
 [Version bump](https://cloudfour.com/thinks/how-to-publish-an-updated-version-of-an-npm-package/)
