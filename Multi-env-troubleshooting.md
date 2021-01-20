@@ -20,7 +20,7 @@ Read more about how to set that here: https://shockoe.com/ideas/development/how-
 Make sure you've given XCode full access to the hard drive:
 
 1. Select System Preferences->Security & Privacy->Full Disk Access
-2. + and add xcode
+2. + and add XCode
 
 ## Android
 
