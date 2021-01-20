@@ -18,6 +18,10 @@ module.exports = {
 react-native run-ios --configuration Release
 ```
 
+* Variables caching (add to caveats)
+
+`yarn start --reset-cache`
+
 ### Typescript
 
 - Create a `types` folder in your project
