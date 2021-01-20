@@ -17,6 +17,11 @@ The variables will automatically be pulled from the appropriate environment and 
 
 Read more about how to set that here: https://shockoe.com/ideas/development/how-to-setup-configurations-and-schemes-in-xcode/
 
+Make sure you've given XCode full access to the hard drive:
+
+1. Select System Preferences->Security & Privacy->Full Disk Access
+2. + and add xcode
+
 ## Android
 
 Make sure to follow the Android signing guide before trying to build prod https://reactnative.dev/docs/signed-apk-android#adding-signing-config-to-your-apps-gradle-config
