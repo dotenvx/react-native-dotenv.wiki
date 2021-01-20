@@ -22,6 +22,14 @@ react-native run-ios --configuration Release
 
 `yarn start --reset-cache`
 
+`expo r -c`
+
+Maybe a solution for updating package.json scripts:
+
+>     "cc": "rimraf node_modules/.cache/babel-loader/*,",
+>     "android": "npm run cc && react-native run-android",
+>     "ios": "npm run cc && react-native run-ios",
+
 ### Typescript
 
 - Create a `types` folder in your project
