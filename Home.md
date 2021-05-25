@@ -11,6 +11,7 @@ module.exports = {
   ]
 }
 ```
+* If using `APP_ENV`, do not use typical dotenv-flow (development, production) and delete your `.env.development` and `.env.production`
 
 ## Publishing
 
