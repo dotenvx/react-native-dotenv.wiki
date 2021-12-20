@@ -12,6 +12,7 @@ module.exports = {
 }
 ```
 * `api.cache(false)`
+* metro.config.js: `resetCache: true`
 
 ## Publishing
 
