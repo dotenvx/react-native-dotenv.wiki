@@ -11,9 +11,7 @@ module.exports = {
   ]
 }
 ```
-* `api.cache(false)`
-* metro.config.js: `resetCache: true`
-* `expo start --clear`
+
 * post issues with `verbose: true`
 
 ## Publishing
