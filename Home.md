@@ -12,8 +12,6 @@ module.exports = {
 }
 ```
 
-* post issues with `verbose: true`
-
 ## Publishing
 
 [Version bump](https://cloudfour.com/thinks/how-to-publish-an-updated-version-of-an-npm-package/)
