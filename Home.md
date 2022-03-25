@@ -12,6 +12,8 @@ module.exports = {
 }
 ```
 
+Use dev dependency unless building a babel library.
+
 ## Publishing
 
 [Version bump](https://cloudfour.com/thinks/how-to-publish-an-updated-version-of-an-npm-package/)
