@@ -13,6 +13,7 @@ module.exports = {
 ```
 
 * `esModuleInterop`: true for typescript
+* yarn add dev dependency
 
 ## Publishing
 
