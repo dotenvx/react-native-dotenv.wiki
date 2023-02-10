@@ -14,6 +14,7 @@ module.exports = {
 
 * `esModuleInterop`: true for typescript
 * yarn add dev dependency
+* add files array https://github.com/tusbar/babel-plugin-dotenv-import/commit/93efb903d615d344287e639ab1a40ca211921dc3
 
 ## Publishing
 
