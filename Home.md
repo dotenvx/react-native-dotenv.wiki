@@ -12,6 +12,8 @@ module.exports = {
 }
 ```
 
+* `esModuleInterop`: true for typescript
+
 ## Publishing
 
 [Version bump](https://cloudfour.com/thinks/how-to-publish-an-updated-version-of-an-npm-package/)
