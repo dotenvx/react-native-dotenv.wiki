@@ -26,6 +26,8 @@ Make sure you've given XCode full access to the hard drive:
 
 Make sure to follow the Android signing guide before trying to build prod https://reactnative.dev/docs/signed-apk-android#adding-signing-config-to-your-apps-gradle-config
 
+[Android expo](https://docs.expo.dev/build-reference/variants/)
+
 ## React Native CLI
 
 Regarding which environment you choose, this is from your [CLI commands](https://github.com/react-native-community/cli/blob/master/docs/commands.md#start). By default, the CLI commands have `NODE_ENV=development` so to use `production` variables, it's a bit of specification.
@@ -36,7 +38,7 @@ Regarding which environment you choose, this is from your [CLI commands](https:/
 
 ## Expo
 
-https://docs.expo.dev/build-reference/variants/
+[Configure in eas.json](https://docs.expo.dev/build/eas-json/#common-use-cases)
 
 ### Reference Material
 
