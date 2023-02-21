@@ -34,6 +34,10 @@ Regarding which environment you choose, this is from your [CLI commands](https:/
 * `react-native run-ios --configuration=Release`
 * `react-native bundle --dev=false`
 
+## Expo
+
+https://docs.expo.dev/build-reference/variants/
+
 ### Reference Material
 
 * [babel environments](https://babeljs.io/docs/en/options#envname)
