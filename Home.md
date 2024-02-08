@@ -15,7 +15,7 @@ module.exports = {
 * remove gitter
 * recommend expo dotenv
 * change how typescript types file is described
-* path complaints come up if you don't add the plugin to your babel config
+* for typescript, set moduleName to `react-native-dotenv`, clear cache
 
 ## Publishing
 
