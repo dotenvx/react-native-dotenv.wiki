@@ -13,6 +13,8 @@ module.exports = {
 ```
 
 * remove gitter
+* recommend expo dotenv
+* change how typescript types file is described
 
 ## Publishing
 
