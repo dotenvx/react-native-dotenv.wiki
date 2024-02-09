@@ -18,6 +18,7 @@ module.exports = {
 * for typescript, set moduleName to `react-native-dotenv`, clear cache
 * `jest --no-cache`
 * encourage people to use `NODE_ENV` instead of `APP_ENV`
+* add windows instructions for `APP_ENV=`
 
 ## Publishing
 
