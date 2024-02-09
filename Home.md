@@ -19,6 +19,7 @@ module.exports = {
 * `jest --no-cache`
 * encourage people to use `NODE_ENV` instead of `APP_ENV`
 * add windows instructions for `APP_ENV=`
+* `npm start -- --reset-cache`
 
 ## Publishing
 
