@@ -16,6 +16,7 @@ module.exports = {
 * recommend expo dotenv
 * change how typescript types file is described
 * for typescript, set moduleName to `react-native-dotenv`, clear cache
+* `jest --no-cache`
 
 ## Publishing
 
