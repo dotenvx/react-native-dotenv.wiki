@@ -17,6 +17,7 @@ module.exports = {
 * change how typescript types file is described
 * for typescript, set moduleName to `react-native-dotenv`, clear cache
 * `jest --no-cache`
+* encourage people to use `NODE_ENV` instead of `APP_ENV`
 
 ## Publishing
 
