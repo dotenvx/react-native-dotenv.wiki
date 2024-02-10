@@ -22,6 +22,8 @@ module.exports = {
 * error if people use `APP_ENV=production` or `APP_ENV=development`
 * `npm start -- --reset-cache`
 * fix dotenv-vault issue [![dotenv-vault](https://badge.dotenv.org/works-with.svg?r=1)](https://www.dotenv.org/r/github.com/dotenv-org/dotenv-vault?r=1)
+* is there a way to automatically install as babel plugin not preset?
+* is there a way to automatically install as devDependency not regular dependency?
 
 ## Publishing
 
