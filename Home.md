@@ -19,6 +19,7 @@ module.exports = {
 * `jest --no-cache`
 * encourage people to use `NODE_ENV` instead of `APP_ENV`
 * add windows instructions for `APP_ENV=`
+* error if people use `APP_ENV=production` or `APP_ENV=development`
 * `npm start -- --reset-cache`
 * fix dotenv-vault issue [![dotenv-vault](https://badge.dotenv.org/works-with.svg?r=1)](https://www.dotenv.org/r/github.com/dotenv-org/dotenv-vault?r=1)
 
