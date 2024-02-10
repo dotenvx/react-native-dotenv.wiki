@@ -20,7 +20,7 @@ module.exports = {
 * encourage people to use `NODE_ENV` instead of `APP_ENV`
 * add windows instructions for `APP_ENV=`
 * `npm start -- --reset-cache`
-* fix dotenv-vault issue
+* fix dotenv-vault issue [![dotenv-vault](https://badge.dotenv.org/works-with.svg?r=1)](https://www.dotenv.org/r/github.com/dotenv-org/dotenv-vault?r=1)
 
 ## Publishing
 
