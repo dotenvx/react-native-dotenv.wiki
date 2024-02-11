@@ -18,6 +18,7 @@ module.exports = {
 * add windows instructions for `APP_ENV=`
 * is there a way to automatically install as babel plugin not preset?
 * is there a way to automatically install as devDependency not regular dependency?
+* `--env-file=.env` 
 
 ## Publishing
 
