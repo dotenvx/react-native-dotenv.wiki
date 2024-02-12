@@ -32,8 +32,8 @@ Make sure to follow the Android signing guide before trying to build prod https:
 
 Regarding which environment you choose, this is from your [CLI commands](https://github.com/react-native-community/cli/blob/master/docs/commands.md#start). By default, the CLI commands have `NODE_ENV=development` so to use `production` variables, it's a bit of specification.
 
-* `react-native run-android --variant=release`
-* `react-native run-ios --configuration=Release`
+* `react-native run-android --mode=release`
+* `react-native run-ios --mode=Release`
 * `react-native bundle --dev=false`
 
 ## Expo
