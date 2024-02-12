@@ -18,7 +18,8 @@ module.exports = {
 * add windows instructions for `APP_ENV=`
 * is there a way to automatically install as babel plugin not preset?
 * is there a way to automatically install as devDependency not regular dependency?
-* `--env-file=.env` 
+* `--env-file=.env`
+* should people use [keychain instead](https://github.com/oblador/react-native-keychain)?
 
 ## Publishing
 
