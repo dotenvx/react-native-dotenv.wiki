@@ -20,6 +20,12 @@ module.exports = {
 * is there a way to automatically install as devDependency not regular dependency?
 * `--env-file=.env`
 
+```javascript
+module.exports = function(api) {
+api.cache(false)
+}
+```
+
 ## Publishing
 
 [Version bump](https://cloudfour.com/thinks/how-to-publish-an-updated-version-of-an-npm-package/)
