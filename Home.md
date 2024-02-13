@@ -22,6 +22,7 @@ module.exports = {
 * `react-native clean`
 * don't use APP_ENV unless you've first tried NODE_ENV
 * this won't work when you do `react-native run-android` or `react-native run-ios`, but it's okay because you just need to run the command once to do the initial build. After that point, you should be able to build changes using `react-native start` where this will work
+* api.cache(false) resets babel cache and --reset-cache resets all caches. the latter is slower, so better to just use the first one
 
 ```javascript
 module.exports = function(api) {
