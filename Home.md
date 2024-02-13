@@ -19,6 +19,7 @@ module.exports = {
 * is there a way to automatically install as babel plugin not preset?
 * is there a way to automatically install as devDependency not regular dependency?
 * `--env-file=.env`
+* `react-native clean`
 
 ```javascript
 module.exports = function(api) {
