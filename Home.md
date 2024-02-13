@@ -20,6 +20,8 @@ module.exports = {
 * is there a way to automatically install as devDependency not regular dependency?
 * `--env-file=.env`
 * `react-native clean`
+* don't use APP_ENV unless you've first tried NODE_ENV
+* this won't work when you do `react-native run-android` or `react-native run-ios`, but it's okay because you just need to run the command once to do the initial build. After that point, you should be able to build changes using `react-native start` where this will work
 
 ```javascript
 module.exports = function(api) {
