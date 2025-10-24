@@ -32,6 +32,8 @@ api.cache(false)
 }
 ```
 
+Add react native web stuff https://github.com/goatandsheep/react-native-dotenv/issues/533
+
 ## Publishing
 
 [Version bump](https://cloudfour.com/thinks/how-to-publish-an-updated-version-of-an-npm-package/)
