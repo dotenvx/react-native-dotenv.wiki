@@ -20,6 +20,8 @@ module.exports = {
 
 Add react native web stuff https://github.com/goatandsheep/react-native-dotenv/issues/533
 
+We are part of holopin partners https://www.holopin.io/@react-native-dotenv
+
 ## Publishing
 
 [Version bump](https://cloudfour.com/thinks/how-to-publish-an-updated-version-of-an-npm-package/)
