@@ -20,7 +20,7 @@ module.exports = {
 
 Add react native web stuff https://github.com/goatandsheep/react-native-dotenv/issues/533
 
-We are part of holopin partners https://www.holopin.io/@react-native-dotenv
+We are part of holopin partners. Congrats on reading the wiki. [Please accept this holopin badge](https://holopin.io/collect/cmrz1qr5b0001km0au4px8iv2).
 
 ## Publishing
 
